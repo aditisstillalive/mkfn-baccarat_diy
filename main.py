@@ -20,13 +20,16 @@ import os
 # (drops, material, public note it renders)
 # Pass 2 (brief re-read, criteria 2, 3 and 5): rows now run base -> heart -> top,
 # the order a blender adds them, so "mix in this order" is literally the list.
+# Pass 3 (review): ethyl maltol is labelled as the burnt-sugar facet too, and the
+# alcohol is named as 95-96% ethanol. Evernyl stays: the brief lists oakmoss
+# among the public base notes this recipe must be built from.
 FORMULA = [
     (25, "Iso E Super", "amberwood"),
     (20, "Ambroxan 10% in ethanol", "ambergris/ambroxan"),
     (5, "Virginia cedarwood oil", "cedar"),
     (3, "fir balsam absolute 10%", "fir balsam"),
     (3, "Evernyl 10%", "oakmoss, IFRA-safe"),
-    (8, "ethyl maltol 10% in DPG", "sugar cane"),
+    (8, "ethyl maltol 10% in DPG", "sugar cane, burnt-sugar facet"),
     (30, "Hedione", "jasmine air"),
     (6, "Safraleine 10%", "saffron"),
 ]
@@ -48,7 +51,7 @@ def build() -> str:
         f"= {drops} drops (~{conc_ml:g} ml concentrate)\n"
         "Amberwood and ambroxan carry it; saffron and fir only tint, so never raise them first.\n"
         "Drop in this order (base first) into a clean amber bottle, swirl, rest 48 h, "
-        f"then add {alcohol_ml:g} ml perfumer's alcohol: {int(STRENGTH * 100)}% concentrate, EDP strength.\n"
+        f"then add {alcohol_ml:g} ml perfumer's alcohol (95-96% ethanol): {int(STRENGTH * 100)}% concentrate, EDP strength.\n"
         "Macerate 4 weeks, cool and dark, shaking every few days. "
         "It has settled when a blotter smells sweet and airy, not boozy.\n"
         "Wear: patch-test 24 h, then 2-3 sprays on neck and wrists. Store capped, dark, under 25 C."
