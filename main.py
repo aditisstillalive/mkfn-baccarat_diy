@@ -18,15 +18,17 @@ an EDP-strength dilution, so the text's numbers cannot drift apart.
 import os
 
 # (drops, material, public note it renders)
+# Pass 2 (brief re-read, criteria 2, 3 and 5): rows now run base -> heart -> top,
+# the order a blender adds them, so "mix in this order" is literally the list.
 FORMULA = [
-    (30, "Hedione", "jasmine air"),
     (25, "Iso E Super", "amberwood"),
     (20, "Ambroxan 10% in ethanol", "ambergris/ambroxan"),
-    (8, "ethyl maltol 10% in DPG", "sugar cane"),
-    (6, "Safraleine 10%", "saffron"),
     (5, "Virginia cedarwood oil", "cedar"),
     (3, "fir balsam absolute 10%", "fir balsam"),
     (3, "Evernyl 10%", "oakmoss, IFRA-safe"),
+    (8, "ethyl maltol 10% in DPG", "sugar cane"),
+    (30, "Hedione", "jasmine air"),
+    (6, "Safraleine 10%", "saffron"),
 ]
 DROP_ML = 0.05
 STRENGTH = 0.20  # concentrate share of the finished bottle (EDP)
@@ -44,8 +46,9 @@ def build() -> str:
         "Materials from perfumery suppliers; drops by pipette, ~0.05 ml each.\n"
         f"{rows}\n"
         f"= {drops} drops (~{conc_ml:g} ml concentrate)\n"
-        f"Mix in this order into a clean amber bottle, then add {alcohol_ml:g} ml perfumer's alcohol: "
-        f"{int(STRENGTH * 100)}%, EDP strength.\n"
+        "Amberwood and ambroxan carry it; saffron and fir only tint, so never raise them first.\n"
+        "Drop in this order (base first) into a clean amber bottle, swirl, rest 48 h, "
+        f"then add {alcohol_ml:g} ml perfumer's alcohol: {int(STRENGTH * 100)}% concentrate, EDP strength.\n"
         "Macerate 4 weeks, cool and dark, shaking every few days. "
         "It has settled when a blotter smells sweet and airy, not boozy.\n"
         "Wear: patch-test 24 h, then 2-3 sprays on neck and wrists. Store capped, dark, under 25 C."
